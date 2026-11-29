@@ -34,7 +34,19 @@ lang: zh-CN
 
 Web 平台技能集。命令行需要 Node.js 22 或以上，可用 `search` 查主题，再用 `retrieve` 读具体指南。 [使用指南](https://developer.chrome.com/docs/modern-web-guidance)
 
-## 知识库
+### [Playwright CLI](https://github.com/microsoft/playwright-cli)
+
+改完网页后，在桌面和手机宽度下重走一次用户操作。改筛选就选一个主题，核对留下了哪些条目；改布局就用同一视口测量两个页面的宽度，发现差异时留截图。
+
+浏览器自动化命令行工具，附可选的 Agent 技能。需要 Node.js 20 或以上、可用浏览器和可访问的测试页面。 [技能说明](https://github.com/microsoft/playwright/blob/main/packages/playwright-core/src/tools/skills/playwright-cli/SKILL.md)
+
+## 文档与知识库
+
+### [MarkItDown](https://github.com/microsoft/markitdown)
+
+要总结报告、比较两版演示稿，或把资料整理进知识库时，先提取成 Markdown。关键数字和复杂表格回到原件核对。
+
+Python 转换工具，按文件格式安装依赖。处理幻灯片可安装 `markitdown[pptx]`，运行 `markitdown slides.pptx -o slides.md`。扫描页需另做文字识别。 [使用指南](https://github.com/microsoft/markitdown#usage)
 
 ### [Graphify](https://github.com/Graphify-Labs/graphify)
 
