@@ -4,7 +4,7 @@ title: AI 交互技巧
 lang: zh-CN
 ---
 
-**中文** · [English](en.md)
+**中文** · [English](en.md) · [AI 技能与工具](skills.html)
 
 # AI 交互技巧
 
