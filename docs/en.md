@@ -4,7 +4,7 @@ title: AI Interaction Tips
 lang: en
 ---
 
-[中文](index.md) · **English**
+[中文](index.md) · **English** · [AI Skills & Tools](skills-en.html)
 
 # AI Interaction Tips
 
