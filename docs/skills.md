@@ -8,22 +8,60 @@ lang: zh-CN
 
 # AI 技能与工具
 
+根据任务、手头材料和要交付的结果，优先选一个合适的工具。先读用法，确认当前环境能用，再执行。没有合适的工具就直接完成任务。
+
 ## 前端设计与开发
 
-- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- [Impeccable](https://github.com/pbakaus/impeccable)
-- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+### [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+从零设计产品页面，或统一多个页面的配色、字体和组件风格。
+
+设计系统 Skill。按所用编码助手安装，检索设计建议需要 Python 3。 [使用指南](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation)
+
+### [Impeccable](https://github.com/pbakaus/impeccable)
+
+已有可运行页面，需要指出哪里难读、层次混乱，再有针对性地修改。
+
+界面评审与打磨 Skill。在项目中安装并初始化，先用 `critique` 评审，再用 `polish` 打磨。 [使用指南](https://impeccable.style/docs)
+
+### [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+实现弹窗、动画等浏览器功能时，选择目标浏览器支持的 CSS 或 Web API。
+
+Web 平台技能集。命令行需要 Node.js 22 或以上，可用 `search` 查主题，再用 `retrieve` 读具体指南。 [使用指南](https://developer.chrome.com/docs/modern-web-guidance)
 
 ## 知识库
 
-- [Archify](https://github.com/tt-a1i/archify)
-- [Graphify](https://github.com/Graphify-Labs/graphify)
+### [Graphify](https://github.com/Graphify-Labs/graphify)
+
+面对陌生代码库，追踪模块依赖，生成可反复查询的知识图谱。
+
+命令行工具与 Agent Skill。读取本地项目生成图谱；文档的语义分析还需助手模型或 API 密钥。 [使用指南](https://docs.graphify.com/quickstart)
 
 ## 工作流编排与项目管理
 
-- [RAGFlow](https://github.com/infiniflow/ragflow)
-- [Plane](https://github.com/makeplane/plane)
+### [RAGFlow](https://github.com/infiniflow/ragflow)
+
+把一批文档接入持续使用的问答流程，让读者能从回答追溯到原文。
+
+检索增强生成平台。需要可访问的服务、已导入的资料和配置好的模型。 [使用指南](https://github.com/infiniflow/ragflow/blob/HEAD/docs/quickstart.mdx)
+
+### [Plane](https://github.com/makeplane/plane)
+
+团队要持续跟踪问题、负责人和迭代进度，并在共享工作区中更新任务。
+
+项目管理平台。使用云端或自托管工作区，写入任务需要相应的项目权限。 [使用指南](https://github.com/makeplane/plane#-installation)
 
 ## 图表绘制
 
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design)
+### [Archify](https://github.com/tt-a1i/archify)
+
+把架构、学习路线或计划做成可点开探索的 HTML 导览，让读者自行浏览细节。
+
+交互图解 Skill。在支持的 Agent 中加载完整技能包，生成的 HTML 可用浏览器打开。 [使用指南](https://github.com/tt-a1i/archify/blob/HEAD/archify/SKILL.md)
+
+### [Diagram Design](https://github.com/cathrynlavery/diagram-design)
+
+为文章或演示制作一张可直接使用的流程图、对比图或架构图，并匹配品牌风格。
+
+制图 Skill。在兼容的 Agent 中加载完整技能包，输出内含 SVG 的独立 HTML 文件。 [使用指南](https://github.com/cathrynlavery/diagram-design/blob/HEAD/skills/diagram-design/SKILL.md)
