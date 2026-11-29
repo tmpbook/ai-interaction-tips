@@ -8,22 +8,60 @@ lang: en
 
 # AI Skills & Tools
 
+Choose the tool that fits the task, the available inputs and the expected deliverable. Start with one tool, read its guide and check that your environment supports it. If none fits, proceed directly.
+
 ## Frontend design and development
 
-- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- [Impeccable](https://github.com/pbakaus/impeccable)
-- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+### [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+Design a new interface or establish shared colors, typography and component styles across pages.
+
+Design system skill. Install it for your coding agent. The design search uses Python 3. [Usage guide](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation)
+
+### [Impeccable](https://github.com/pbakaus/impeccable)
+
+Review a working interface for readability and visual hierarchy, then refine the affected elements.
+
+UI review skill. Install and initialize it in the project, use `critique` for feedback, then `polish` for refinements. [Usage guide](https://impeccable.style/docs)
+
+### [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+Choose CSS or Web APIs supported by your target browsers when implementing features such as dialogs or animations.
+
+Web platform skills. With Node.js 22 or later, use `search` to find a topic and `retrieve` to read the guide. [Usage guide](https://developer.chrome.com/docs/modern-web-guidance)
 
 ## Knowledge bases
 
-- [Archify](https://github.com/tt-a1i/archify)
-- [Graphify](https://github.com/Graphify-Labs/graphify)
+### [Graphify](https://github.com/Graphify-Labs/graphify)
+
+Trace module dependencies in an unfamiliar codebase and build a graph you can query again later.
+
+CLI and agent skill. Build the graph from local project files. Semantic analysis of documents also needs an assistant model or API key. [Usage guide](https://docs.graphify.com/quickstart)
 
 ## Workflow orchestration and project management
 
-- [RAGFlow](https://github.com/infiniflow/ragflow)
-- [Plane](https://github.com/makeplane/plane)
+### [RAGFlow](https://github.com/infiniflow/ragflow)
+
+Build an ongoing question-answering workflow over a document collection, with citations back to the source passages.
+
+Retrieval-augmented generation platform. Use an accessible instance with documents ingested and models configured. [Usage guide](https://github.com/infiniflow/ragflow/blob/HEAD/docs/quickstart.mdx)
+
+### [Plane](https://github.com/makeplane/plane)
+
+Track issues, owners and cycles over time, and update tasks in a shared team workspace.
+
+Project management platform. Use a cloud or self-hosted workspace with project permissions for the updates you need. [Usage guide](https://github.com/makeplane/plane#-installation)
 
 ## Diagramming
 
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design)
+### [Archify](https://github.com/tt-a1i/archify)
+
+Turn an architecture, learning path or plan into an interactive HTML walkthrough that readers can explore.
+
+Interactive diagram skill. Load the full skill package in a compatible agent and open the generated HTML in a browser. [Usage guide](https://github.com/tt-a1i/archify/blob/HEAD/archify/SKILL.md)
+
+### [Diagram Design](https://github.com/cathrynlavery/diagram-design)
+
+Produce a publication-ready flowchart, comparison or architecture diagram that matches a brand or presentation.
+
+Diagramming skill. Load the full package in a compatible agent to produce a self-contained HTML file with embedded SVG. [Usage guide](https://github.com/cathrynlavery/diagram-design/blob/HEAD/skills/diagram-design/SKILL.md)
