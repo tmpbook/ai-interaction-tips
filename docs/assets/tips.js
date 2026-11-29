@@ -10,7 +10,7 @@
   themeSelect.value = window.tipsTheme?.get() || "system";
   themeSelect.addEventListener("change", () => window.tipsTheme?.set(themeSelect.value));
   theme.append(caption, themeSelect);
-  library?.querySelector(":scope > p")?.append(theme);
+  library?.querySelector(".site-nav")?.append(theme);
   const labels = chinese ? {
     topic: "主题", level: "难度", allTopics: "全部主题", allLevels: "全部难度",
     beginner: "入门", advanced: "进阶", details: "查看用法",

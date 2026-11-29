@@ -4,7 +4,11 @@ title: AI 交互技巧
 lang: zh-CN
 ---
 
-**中文** · [English](en.md) · [AI 技能与工具](skills.html)
+<nav class="site-nav" aria-label="站点导航">
+  <a href="./" aria-current="page">交互技巧</a>
+  <a href="skills.html">技能与工具</a>
+  <a class="language-link" href="en.html" hreflang="en" lang="en">English</a>
+</nav>
 
 # AI 交互技巧
 

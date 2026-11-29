@@ -4,7 +4,11 @@ title: AI 技能与工具
 lang: zh-CN
 ---
 
-**中文** · [English](skills-en.html) · [交互技巧首页](./)
+<nav class="site-nav" aria-label="站点导航">
+  <a href="./">交互技巧</a>
+  <a href="skills.html" aria-current="page">技能与工具</a>
+  <a class="language-link" href="skills-en.html" hreflang="en" lang="en">English</a>
+</nav>
 
 # AI 技能与工具
 

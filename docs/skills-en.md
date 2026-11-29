@@ -4,7 +4,11 @@ title: AI Skills & Tools
 lang: en
 ---
 
-[中文](skills.html) · **English** · [Interaction tips](en.html)
+<nav class="site-nav" aria-label="Navigation">
+  <a href="en.html">Interaction tips</a>
+  <a href="skills-en.html" aria-current="page">Skills &amp; tools</a>
+  <a class="language-link" href="skills.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+</nav>
 
 # AI Skills & Tools
 
