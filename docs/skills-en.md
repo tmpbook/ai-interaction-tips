@@ -34,7 +34,19 @@ Choose CSS or Web APIs supported by your target browsers when implementing featu
 
 Web platform skills. With Node.js 22 or later, use `search` to find a topic and `retrieve` to read the guide. [Usage guide](https://developer.chrome.com/docs/modern-web-guidance)
 
-## Knowledge bases
+### [Playwright CLI](https://github.com/microsoft/playwright-cli)
+
+After changing a page, run the same task on desktop and mobile. For a filter, select a topic and check which items remain. For a layout fix, compare element widths at the same viewport. Capture a screenshot of any mismatch.
+
+Browser automation CLI with an optional agent skill. Requires Node.js 20 or later, a working browser and a reachable test page. [Agent skill](https://github.com/microsoft/playwright/blob/main/packages/playwright-core/src/tools/skills/playwright-cli/SKILL.md)
+
+## Documents and knowledge bases
+
+### [MarkItDown](https://github.com/microsoft/markitdown)
+
+When a report or slide deck needs to be summarized, compared or added to a knowledge base, convert it to Markdown first. Check key figures and complex tables against the original.
+
+Python converter with format-specific dependencies. For a slide deck, install `markitdown[pptx]` and run `markitdown slides.pptx -o slides.md`. Scanned pages need a separate OCR step. [Usage guide](https://github.com/microsoft/markitdown#usage)
 
 ### [Graphify](https://github.com/Graphify-Labs/graphify)
 
