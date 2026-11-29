@@ -236,7 +236,6 @@ a { color: var(--accent); text-underline-offset: .2em; }
 .site-nav .theme-control { margin: 0; }
 .library > h1 + p { max-width: 65ch; }
 .tip-results { align-self: center; }
-.library:has(.site-nav a:nth-child(2)[aria-current]) { max-width: 60rem; }
 .library > h2 {
   border-top: 1px solid var(--line);
   margin: 2rem 0 1rem;
