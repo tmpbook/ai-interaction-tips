@@ -58,6 +58,13 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Explain the rules each example illustrates and what makes a negative example unacceptable. Do not carry names, numbers, or facts from examples into new material. Check understanding on a small case first.
 - **Copyable prompt:** “Task: [requirements]. Example one input: [content]; ideal output: [content]. Example two input: [content]; ideal output: [content]. Follow the format and processing rules without reusing example facts or numbers. New input: [content]. Mark missing information for confirmation. If the examples conflict with the requirements, flag the conflict first.”
 
+### Ask for next steps at three levels of effort
+
+**Beginner**
+
+- When you have a goal but are unsure where to start, share your experience, available time, and constraints. Compare three options by effort, then break down tomorrow’s first step for the one you choose.
+- **Copyable prompt:** “My goal is [goal]. I’ve tried [attempts], have [time] tomorrow, and need to work within [constraints]. Suggest three options in order of effort. Describe the expected outcome and cost of each. Wait for me to choose, then give me tomorrow’s first step and a way to tell when it’s done.”
+
 ## Context & Materials {#context}
 
 ### Speak rough ideas first, then organize them
@@ -129,6 +136,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - These constraints support verification but do not guarantee correctness. For long drafts, confirm an outline first.
 - Prioritize checking amounts, dates, percentages, names, and places. For images requiring exact wording, create the background and editable text separately, then compare the final result with the approved copy.
 - Ask for up to three consequential claims with the weakest support to prioritize checking. Unflagged claims are not thereby verified. For numerical forecasts, request the calculation, inputs, and assumptions.
+- When reviewing a brief, put each key claim, its source location, and the supporting passage on one row. Open the link and compare units, scope, and dates. Check that the passage supports the specific claim.
 - **Copyable prompt:** “Answer only from the material I provide. For every factual claim, cite the material name and section, page, or relevant excerpt. Mark unsupported points as unverified. Separate facts from inferences and do not invent references. Preserve the unconfirmed status of features, dates, and outcomes. Provide an outline for confirmation before drafting, then list items to verify. Material: [content].”
 
 ### Check assumptions before discussing solutions
@@ -190,6 +198,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 - Use this when preparing scheduled or background work. Specify the time window and timezone, delivery location and format, data sources, decision criteria, and responses to missing or stale data and tool failures.
 - Distinguish no change from failure to retrieve information. Define duplicate handling and allowed actions. Preserve unresolved questions when no one is available to answer, without expanding permissions.
+- For the first run, choose a small batch that includes both normal input and missing data. Check the delivery location, content, and failure report before expanding the run.
 - **Copyable prompt:** “Rewrite [task] as an unattended work order: schedule and timezone [fill in], data time window [fill in], permitted sources [fill in], and delivery location and format [fill in]. Include the run date and checkable evidence. Define separate outputs for no change, missing data, stale data, and tool failure, plus deduplication rules. Allow only [actions] and prohibit [actions]. Report missing prerequisites as blockers instead of guessing or acting without authorization. Output the work order only; do not schedule it.”
 
 ### Start an assistant with read-only access and expand permissions gradually
@@ -207,6 +216,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Use this when an agent edits files, publishes content, or operates external systems. Define where success should be observable, then provide the result, system receipt, or freshly read state with the checked object and time.
 - Sending a request does not prove success. Local caches, completion files, and the AI's own summary can help track work but cannot independently prove an external action succeeded. Mark insufficiently supported results as attempted or unconfirmed.
 - Explain what tests covered and what they did not. UI messages must match actual capabilities and receipts: saving a draft is not publishing, and success should not appear before confirmation.
+- After publishing, check the reader’s path. Refresh the list, open the item, and check that its text and images load. Record the outcome as complete, awaiting confirmation, or incomplete, with the page or failure record.
 - **Copyable prompt:** “After [task], list actions taken, verified results, and unresolved items against the acceptance criteria. Attach a checkable file location, system receipt, or freshly read state for each, including the object and check time. Explain what the tests establish and what they do not cover. Do not claim completion without independent evidence or treat your own completion marker as proof.”
 
 ### Preview and verify changes to a legacy project
@@ -216,6 +226,13 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Use this for scripts that fill gaps in existing data or configuration. Define the permitted changes, behavior to preserve, and rollback procedure. Run in an environment with test data and no access to production resources.
 - Include both a missing value and an existing value in the test copy. Preview the changes, run the script, and compare actual changes with the preview. Run it again on the same copy and expect zero additional changes. Check existing values and out-of-scope records as well.
 - **Copyable prompt:** “Fill [gap] within [scope] while preserving [behavior]. First confirm the test environment is isolated from production and record the initial state and rollback procedure. Preview the expected changes, apply them to the test copy, compare actual changes with the preview, then run again. Report the second run's change count, any out-of-scope differences, and anything still unverified.”
+
+### Build and check a spreadsheet formula with sample rows
+
+**Beginner**
+
+- Keep column letters, row numbers, and headers visible in a cropped screenshot. Replace sensitive values with fictional ones. Supply a result you calculated by hand and check a blank or duplicate value as well.
+- **Copyable prompt:** “I use [spreadsheet app]. In [cell], calculate [goal] and fill the formula down. Here are the columns and sample rows: [screenshot or pasted data]. For row [number], I expect [value]. Handle blanks using [rule]. Give me a formula I can paste, explain which references stay fixed when copied, and work through the sample row.”
 
 ## Evaluation & Reuse {#evaluation}
 
