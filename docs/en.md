@@ -119,6 +119,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - For a weekly update, supply five factual work notes and combine them into three sentences organized around outcomes. Preserve supported results, impact, and unfinished work; do not turn activity into an invented achievement.
 - Replace vague praise with concrete actions and facts: explain what changed and what happened instead of claiming something was “effectively improved.” Preserve qualifiers such as “expected” or “may” when accuracy depends on them; do not ban all adverbs or split paragraphs by arbitrary character counts.
 - Supply relevant original material, the audience, and fixed fields, such as a notice's time, location, preparation, and contact. Use familiar words and one point per paragraph. Revise one specific issue at a time while preserving confirmed requirements.
+- Before editing, mark figures, units, technical terms and exact clause wording such as “must,” “and” and “or.” Compare these against the original, cut empty openings and closings, and read the message aloud as if the recipient were in the room.
 - **Copyable prompt:** “Combine these five work notes into a three-sentence weekly update organized around outcomes. Preserve known results, impact, and unfinished work. Stay within [length limit]. Replace [phrases to avoid, such as ‘empowered the team’] with actions supported by the notes. Flag missing results for confirmation. Notes: [paste notes].”
 - **Copyable prompt:** “Rewrite this for [audience]. Open with the conclusion they need most, use our existing terminology, and prefer active voice. Organize it in the order the reader needs, and keep process details that help them understand or act.”
 
@@ -203,6 +204,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Use this when preparing scheduled or background work. Specify the time window and timezone, delivery location and format, data sources, decision criteria, and responses to missing or stale data and tool failures.
 - Distinguish no change from failure to retrieve information. Define duplicate handling and allowed actions. Preserve unresolved questions when no one is available to answer, without expanding permissions.
 - For the first run, choose a small batch that includes both normal input and missing data. Check the delivery location, content, and failure report before expanding the run.
+- For a competitor digest, compare official announcements with the last human-approved table. For each change, show the previous value, new value and supporting source. Keep unverified items separate and update the baseline only with approved changes.
 - **Copyable prompt:** “Rewrite [task] as an unattended work order: schedule and timezone [fill in], data time window [fill in], permitted sources [fill in], and delivery location and format [fill in]. Include the run date and checkable evidence. Define separate outputs for no change, missing data, stale data, and tool failure, plus deduplication rules. Allow only [actions] and prohibit [actions]. Report missing prerequisites as blockers instead of guessing or acting without authorization. Output the work order only; do not schedule it.”
 
 ### Start an assistant with read-only access and expand permissions gradually
@@ -221,6 +223,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Sending a request does not prove success. Local caches, completion files, and the AI's own summary can help track work but cannot independently prove an external action succeeded. Mark insufficiently supported results as attempted or unconfirmed.
 - Explain what tests covered and what they did not. UI messages must match actual capabilities and receipts: saving a draft is not publishing, and success should not appear before confirmation.
 - After publishing, check the reader’s path. Refresh the list, open the item, and check that its text and images load. Record the outcome as complete, awaiting confirmation, or incomplete, with the page or failure record.
+- Match the check to the deliverable. Reopen a file at the agreed path and inspect its contents. For a table update, retrieve the new row by its unique ID. For a publication, open the final URL and check that it shows the version just published.
 - **Copyable prompt:** “After [task], list actions taken, verified results, and unresolved items against the acceptance criteria. Attach a checkable file location, system receipt, or freshly read state for each, including the object and check time. Explain what the tests establish and what they do not cover. Do not claim completion without independent evidence or treat your own completion marker as proof.”
 
 ### Preview and verify changes to a legacy project
