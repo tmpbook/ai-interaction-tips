@@ -86,6 +86,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 - Use this for long reports, proposals, or manuals. State your reading goal, ask the AI to map the document and identify relevant sections, then choose passages to examine.
 - List the sections or pages actually read, unread parts, and uncertain coverage. Seeing the table of contents does not mean the body was read. Report totals only when verifiable, and check coverage of key sections before drawing conclusions.
+- If the document exceeds the input limit, split it at section boundaries. Label each chunk with its original page or paragraph range and repeat the last paragraph at the start of the next chunk. When merging results, check for gaps and count overlapping passages only once.
 - Distinguish the original table of contents from an inferred outline. Request section or paragraph references and flag information absent from the document.
 - For a one-page brief, specify the reader and the decision they face. For an implementation lead, extract next steps, dependencies, and risks from the sections read, with a reference for each item.
 - **Copyable prompt:** “My goal in reading this document is [goal]. First list sections or pages actually read, unread parts, and uncertain coverage. Then list the table of contents or structure, mark any inferred outline, and identify the relevant sections. Answer only from the parts read; seeing the contents does not establish full coverage. Wait for me to choose, then explain those passages with references to their location. Do not fill gaps with unsupported information.”
@@ -141,8 +142,9 @@ AI interaction tips, with reusable examples and notes on what worked.
 - These constraints support verification but do not guarantee correctness. For long drafts, confirm an outline first.
 - Prioritize checking amounts, dates, percentages, names, and places. For images requiring exact wording, create the background and editable text separately, then compare the final result with the approved copy.
 - Ask for up to three consequential claims with the weakest support to prioritize checking. Unflagged claims are not thereby verified. For numerical forecasts, request the calculation, inputs, and assumptions.
+- For scanned PDFs or tables that span pages, extract the relevant rows with their headers, units and page numbers first. Open the original page and verify each critical figure against its row and column before citing it.
 - When reviewing a brief, put each key claim, its source location, and the supporting passage on one row. Open the link and compare units, scope, and dates. Check that the passage supports the specific claim.
-- **Copyable prompt:** “Answer only from the material I provide. For every factual claim, cite the material name and section, page, or relevant excerpt. Mark unsupported points as unverified. Separate facts from inferences and do not invent references. Preserve the unconfirmed status of features, dates, and outcomes. Provide an outline for confirmation before drafting, then list items to verify. Material: [content].”
+- **Copyable prompt:** “Answer only from the material I provide. For every factual claim, cite the material name and section, page, or relevant excerpt. Mark unsupported points as unverified. Separate supported facts, disagreements in the material and your own inferences. For disputed claims, identify the evidence on each side and what observation would change the conclusion. Do not invent references. Preserve the unconfirmed status of features, dates, and outcomes. Provide an outline for confirmation before drafting, then list items to verify. Material: [content].”
 
 ### Check assumptions before discussing solutions
 
