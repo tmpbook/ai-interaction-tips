@@ -182,6 +182,13 @@ AI interaction tips, with reusable examples and notes on what worked.
 - In content production, assign work by deliverable. For example, the researcher hands verified facts and open questions to the writer, who drafts from those notes. You approve the topic and final copy. Add a role when another stage will use its output.
 - **Copyable prompt:** “Implement only this feature. First propose the simplest implementation and the acceptance criteria, then wait for my confirmation.”
 
+### Build a personal workbench from real work samples {#personal-workbench}
+
+**Advanced**
+
+- Use this when a recurring task spans several files and you need to pick it up the next day. Choose a pair of inputs and outputs from the same task, such as meeting minutes and the tracker updated after that meeting.
+- **Copyable prompt:** “Use the files in [workspace] to build a personal workbench. At the end of the day I want to see what moved forward, what still needs confirmation and where to start tomorrow. (1) Collect representative inputs and finished outputs using links or copies. Preserve the originals. (2) Trace each recurring workflow from input through processing to output. Cite a sample, distinguish observations from guesses and recommend one workflow to build first. (3) Use grill me with docs to resolve one decision at a time using real examples. How should we record a missing owner or date? When the same item comes up again, do we update it or create another? (4) Use to spec to record inputs, decisions, exceptions and expected results. Mark unresolved details as pending. (5) Use to ticket to split the work into independently testable features. Give each a sample and a pass condition. (6) Build a clickable prototype populated with one real sample. Let me walk through importing it, correcting an extraction error and finding the next action. Wait for my feedback and revise the prototype and spec before implementation. (7) Use implement-spec to build and test each feature. Record progress on an unfinished item, close and reopen the workbench, and verify that I can see what changed and resume from the saved next step. Deliver the workbench link or path, the scenarios tested and any open decisions. If a named skill is unavailable, follow the steps directly. Start by finding one connected set of samples.”
+
 ### Ask the AI to keep going within the authorized scope
 
 **Advanced**
