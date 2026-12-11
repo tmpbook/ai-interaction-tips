@@ -28,7 +28,7 @@ When the user pastes daily AI-tip digests, curate and merge useful material into
 ## Implementation and Verification
 
 - For routine content updates, edit only the two language pages. Change shared assets, the layout, README, or this file when the requested work requires it.
-- Preserve the Markdown structure used by the card renderer: topic H2 with its stable ID, tip H3, a standalone difficulty paragraph immediately after the title, then the body and localized bold prompt label.
+- Preserve the Markdown structure used by the card renderer: topic H2 with its stable ID, tip H3 with a unique permanent ASCII anchor shared across languages (for example `{#personal-workbench}`), a standalone difficulty paragraph immediately after the title, then the body and localized bold prompt label.
 - Preserve asset version parameters in the shared layout so updated pages do not reuse incompatible cached scripts.
 - Before committing, check corresponding topics, order, difficulty labels, language links, and copyable prompts. Confirm no entries were accidentally lost and no maintenance instructions leaked into the published content.
 - For changes to topic IDs, difficulty labels, or rendering, check the filters and card counts on both languages using rendered HTML. Test relevant filter combinations and copy behavior when affected. Distinguish DOM tests from real browser checks.

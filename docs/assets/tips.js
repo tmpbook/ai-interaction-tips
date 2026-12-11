@@ -47,7 +47,10 @@
 
     const card = element("article", "tip-card");
     card.dataset.level = level;
-    card.append(element("span", "tip-tag", levels[level]), heading.cloneNode(true));
+    card.id = heading.id;
+    const title = heading.cloneNode(true);
+    title.removeAttribute("id");
+    card.append(element("span", "tip-tag", levels[level]), title);
 
     const description = items.find(item => item !== promptItem && !item.querySelector("strong"));
     if (description) {
@@ -60,8 +63,9 @@
     details.append(element("summary", "", labels.details), ...body.map(node => node.cloneNode(true)));
     card.append(details);
 
+    const actions = element("div", "tip-actions");
+    card.append(actions);
     if (prompt) {
-      const actions = element("div", "tip-actions");
       const button = element("button", "tip-copy");
       button.type = "button";
       const icon = element("span", "tip-copy-icon");
@@ -72,7 +76,7 @@
       const status = element("span", "tip-status sr-only");
       status.setAttribute("role", "status");
       actions.append(button, status);
-      card.append(actions);
+
 
       button.addEventListener("click", async () => {
         status.textContent = "";
@@ -91,6 +95,26 @@
         }
       });
     }
+    const link = element("a", "tip-share", chinese ? "复制链接" : "Copy link");
+    link.href = "#" + encodeURIComponent(card.id);
+    link.setAttribute("aria-live", "polite");
+    actions.append(link);
+    let reset;
+    link.addEventListener("click", async event => {
+      event.preventDefault();
+      const url = new URL(link.href);
+      url.search = "";
+      try {
+        await navigator.clipboard.writeText(url.href);
+        link.textContent = chinese ? "链接已复制" : "Link copied";
+        clearTimeout(reset);
+        reset = setTimeout(() => {
+          link.textContent = chinese ? "复制链接" : "Copy link";
+        }, 1800);
+      } catch {
+        window.prompt(chinese ? "请复制卡片链接" : "Copy this link", url.href);
+      }
+    });
     return card;
   }
 
@@ -167,6 +191,29 @@
 
   controls.addEventListener("change", filter);
   filter();
-  const anchor = location.hash.slice(1);
-  if (keys.includes(anchor)) document.getElementById(anchor).scrollIntoView();
+  const language = library.querySelector(".language-link");
+  function locate() {
+    const target = document.getElementById(location.hash.slice(1));
+    const card = target?.closest(".tip-card");
+    if (language) language.hash = card?.id || "";
+    if (!card) {
+      if (target && keys.includes(target.id)) target.scrollIntoView();
+      return;
+    }
+    if (card.hidden || card.closest(".tip-topic").hidden) {
+      topicFilter.value = "";
+      levelFilter.value = "";
+      filter();
+    }
+    card.scrollIntoView({ block: "center" });
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const highlight = { boxShadow: "0 0 0 3px var(--accent)", backgroundColor: "var(--accent-soft)" };
+    card.animate(reduced ? [highlight, highlight] : [{}, highlight, {}], {
+      duration: reduced ? 1800 : 850,
+      iterations: reduced ? 1 : 2,
+      easing: "ease-in-out"
+    });
+  }
+  window.addEventListener("hashchange", locate);
+  window.addEventListener("load", () => requestAnimationFrame(locate), { once: true });
 })();

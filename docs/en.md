@@ -22,7 +22,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 ## Requirements & Questions {#requirements}
 
-### Provide background, goals, constraints, and acceptance criteria
+### Provide background, goals, constraints, and acceptance criteria {#task-brief}
 
 **Beginner**
 
@@ -34,7 +34,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - For custom instructions, name the audience and the behavior you want. For example, “Use short sentences in team notices. Ask me if the time or location is missing.” Try it on a familiar notice with a missing detail and check whether the assistant asks before keeping the rule.
 - **Copyable prompt:** “Background: [why this arose]. Goal: [intended outcome]. Constraints: [time, budget, boundaries]. Acceptance criteria: [checkable conditions]. Materials and examples: [content]. Check for missing information that could affect the result, distinguish facts from assumptions, then complete [task] in [format].”
 
-### Ask the AI to clarify an underspecified request
+### Ask the AI to clarify an underspecified request {#clarify-request}
 
 **Beginner**
 
@@ -44,7 +44,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - End the interview when goals, constraints, and consequential gaps are resolved, rather than relying on the model's self-reported confidence percentage.
 - **Copyable prompt:** “Before drafting, restate your understanding of the task in up to three sentences. Ask up to three questions that most affect the result, one at a time, without repeating questions already answered. Then summarize the goal, constraints, and deliverable requirements, and wait for my confirmation before drafting.”
 
-### Define the intended outcome before choosing a deliverable
+### Define the intended outcome before choosing a deliverable {#define-outcome}
 
 **Advanced**
 
@@ -54,7 +54,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Before automating, identify the user's friction at a specific step and establish a baseline from existing data; leave unknown numbers unspecified. Compare the costs of simple rules, workflows, and model-based options. Define success criteria, failure signals, and a fallback. Test ambitious targets for feasibility before treating them as commitments.
 - **Copyable prompt:** “I need [deliverable] for [audience] to help them [understand or act]. First help me define checkable success criteria, examine the available original material and gaps, then suggest relevant professional methods and any missing steps that affect the outcome. Explain the purpose and cost of each step and the evidence or tests that can independently verify the result, and wait for me to confirm the scope before executing.”
 
-### Align expectations with input and output examples
+### Align expectations with input and output examples {#examples}
 
 **Beginner**
 
@@ -62,7 +62,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Explain the rules each example illustrates and what makes a negative example unacceptable. Do not carry names, numbers, or facts from examples into new material. Check understanding on a small case first.
 - **Copyable prompt:** “Task: [requirements]. Example one input: [content]; ideal output: [content]. Example two input: [content]; ideal output: [content]. Follow the format and processing rules without reusing example facts or numbers. New input: [content]. Mark missing information for confirmation. If the examples conflict with the requirements, flag the conflict first.”
 
-### Ask for next steps at three levels of effort
+### Ask for next steps at three levels of effort {#effort-levels}
 
 **Beginner**
 
@@ -71,7 +71,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 ## Context & Materials {#context}
 
-### Speak rough ideas first, then organize them
+### Speak rough ideas first, then organize them {#voice-notes}
 
 **Beginner**
 
@@ -80,7 +80,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Paste exact numbers and error messages separately. When correcting yourself, identify the statement to replace. For action planning, request up to five tasks and list uncertainties separately.
 - **Copyable prompt:** “Organize these rough spoken notes into goals, known facts, constraints, and questions to resolve. Preserve uncertainty and list contradictions separately without making decisions for me. Notes: [paste transcript].”
 
-### Map a long document before reading selected sections
+### Map a long document before reading selected sections {#long-documents}
 
 **Beginner**
 
@@ -91,7 +91,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - For a one-page brief, specify the reader and the decision they face. For an implementation lead, extract next steps, dependencies, and risks from the sections read, with a reference for each item.
 - **Copyable prompt:** “My goal in reading this document is [goal]. First list sections or pages actually read, unread parts, and uncertain coverage. Then list the table of contents or structure, mark any inferred outline, and identify the relevant sections. Answer only from the parts read; seeing the contents does not establish full coverage. Wait for me to choose, then explain those passages with references to their location. Do not fill gaps with unsupported information.”
 
-### Summarize long conversations and prepare a handoff for the next chat
+### Summarize long conversations and prepare a handoff for the next chat {#chat-handoff}
 
 **Advanced**
 
@@ -105,14 +105,14 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 ## Writing & Verification {#output}
 
-### Ask for three sentences when a reply is too long
+### Ask for three sentences when a reply is too long {#three-sentences}
 
 **Beginner**
 
 - Extract the points that matter most for your decision, then ask about anything important that is missing. This helps when you already have a full answer and the main point is hard to find.
 - **Copyable prompt:** “If you could keep only three sentences, which three would you keep?”
 
-### Rewrite the answer for its intended reader
+### Rewrite the answer for its intended reader {#reader-first}
 
 **Beginner**
 
@@ -124,7 +124,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - **Copyable prompt:** “Combine these five work notes into a three-sentence weekly update organized around outcomes. Preserve known results, impact, and unfinished work. Stay within [length limit]. Replace [phrases to avoid, such as ‘empowered the team’] with actions supported by the notes. Flag missing results for confirmation. Notes: [paste notes].”
 - **Copyable prompt:** “Rewrite this for [audience]. Open with the conclusion they need most, use our existing terminology, and prefer active voice. Organize it in the order the reader needs, and keep process details that help them understand or act.”
 
-### Preserve uncertainty when drafting meeting minutes
+### Preserve uncertainty when drafting meeting minutes {#meeting-minutes}
 
 **Beginner**
 
@@ -133,7 +133,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - List only actions confirmed in the meeting. Mark unconfirmed owners or dates as pending confirmation, and preserve qualifiers such as “aim for” and “expected.”
 - **Copyable prompt:** “First list information missing from the transcript, such as owners and dates. Then organize the minutes into confirmed decisions, suggestions under discussion, and open issues. List only confirmed action items and mark missing owners or dates as pending confirmation. Check each item against the transcript for suggestions recorded as decisions or target dates recorded as commitments. List follow-up questions separately.”
 
-### Make factual claims traceable to the provided material
+### Make factual claims traceable to the provided material {#evidence}
 
 **Beginner**
 
@@ -146,7 +146,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - When reviewing a brief, put each key claim, its source location, and the supporting passage on one row. Open the link and compare units, scope, and dates. Check that the passage supports the specific claim.
 - **Copyable prompt:** “Answer only from the material I provide. For every factual claim, cite the material name and section, page, or relevant excerpt. Mark unsupported points as unverified. Separate supported facts, disagreements in the material and your own inferences. For disputed claims, identify the evidence on each side and what observation would change the conclusion. Do not invent references. Preserve the unconfirmed status of features, dates, and outcomes. Provide an outline for confirmation before drafting, then list items to verify. Material: [content].”
 
-### Check assumptions before discussing solutions
+### Check assumptions before discussing solutions {#check-assumptions}
 
 **Advanced**
 
@@ -158,7 +158,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - **Copyable prompt:** “Facts and constraints: [material]. Plan to evaluate: [plan]. Restate the strongest case for the plan in terms its supporters would recognize. Identify the assumption that case depends on. Separate facts, hypotheses, and gaps, then weigh the evidence for and against the plan. Suggest up to three testable reasons it might fail. Do not invent evidence to fill a list or create false balance. Choose the objection I am most likely to overlook that could change my decision, and design a low-cost test for this week. Specify the steps, observable measures, and results that would warrant changing the plan.”
 - **Copyable prompt:** “Examine my judgment first and identify up to three concerns with specific reasons. Quote the relevant part of my statement and explain the evidence and conditions to test. Say so if you find no concerns. Wait for me to choose one and provide my reasoning, then reassess. Finally, place the original and revised conclusions side by side, identifying changes, reasons, and remaining uncertainties.”
 
-### Derive writing style and judgment rules from your own work
+### Derive writing style and judgment rules from your own work {#writing-style}
 
 **Advanced**
 
@@ -170,7 +170,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 ## Tasks & Collaboration {#workflow}
 
-### Agree on a plan, then deliver one feature at a time
+### Agree on a plan, then deliver one feature at a time {#phased-delivery}
 
 **Advanced**
 
@@ -189,14 +189,14 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Use this when a recurring task spans several files and you need to pick it up the next day. Choose a pair of inputs and outputs from the same task, such as meeting minutes and the tracker updated after that meeting.
 - **Copyable prompt:** “Use the files in [workspace] to build a personal workbench. At the end of the day I want to see what moved forward, what still needs confirmation and where to start tomorrow. (1) Collect representative inputs and finished outputs using links or copies. Preserve the originals. (2) Trace each recurring workflow from input through processing to output. Cite a sample, distinguish observations from guesses and recommend one workflow to build first. (3) Use grill me with docs to resolve one decision at a time using real examples. How should we record a missing owner or date? When the same item comes up again, do we update it or create another? (4) Use to spec to record inputs, decisions, exceptions and expected results. Mark unresolved details as pending. (5) Use to ticket to split the work into independently testable features. Give each a sample and a pass condition. (6) Build a clickable prototype populated with one real sample. Let me walk through importing it, correcting an extraction error and finding the next action. Wait for my feedback and revise the prototype and spec before implementation. (7) Use implement-spec to build and test each feature. Record progress on an unfinished item, close and reopen the workbench, and verify that I can see what changed and resume from the saved next step. Deliver the workbench link or path, the scenarios tested and any open decisions. If a named skill is unavailable, follow the steps directly. Start by finding one connected set of samples.”
 
-### Ask the AI to keep going within the authorized scope
+### Ask the AI to keep going within the authorized scope {#authorized-scope}
 
 **Advanced**
 
 - Use this for tasks with a clear goal and several steps. For low-risk, reversible details, state a reasonable assumption and proceed. Ask first about decisions that change the goal or scope or have irreversible consequences.
 - **Copyable prompt:** “Once the goal and deliverables are clear, carry out the authorized steps through delivery. State your assumptions and proceed on small, reversible details. Ask me first about decisions that change the scope, require authorization, or are irreversible.”
 
-### Clarify learning needs before teaching and practice
+### Clarify learning needs before teaching and practice {#interactive-learning}
 
 **Advanced**
 
@@ -206,7 +206,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - To explore relationships between variables, turn one concept into a simple interactive page with sliders and exercises. Check formulas, boundary values, and scoring against known answers before practicing. Offline use depends on whether external resources are required.
 - **Copyable prompt:** “I want to learn [topic]. Ask me questions over several rounds to clarify my goal, existing knowledge, scope, and schedule. Summarize a learning brief for my confirmation. Then teach one concept and give one exercise per round, waiting for my answer before feedback. End each stage with a case to check understanding and adjust the next stage.”
 
-### Specify deliverables, exceptions, and boundaries for unattended tasks
+### Specify deliverables, exceptions, and boundaries for unattended tasks {#unattended-tasks}
 
 **Advanced**
 
@@ -216,7 +216,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - For a competitor digest, compare official announcements with the last human-approved table. For each change, show the previous value, new value and supporting source. Keep unverified items separate and update the baseline only with approved changes.
 - **Copyable prompt:** “Rewrite [task] as an unattended work order: schedule and timezone [fill in], data time window [fill in], permitted sources [fill in], and delivery location and format [fill in]. Include the run date and checkable evidence. Define separate outputs for no change, missing data, stale data, and tool failure, plus deduplication rules. Allow only [actions] and prohibit [actions]. Report missing prerequisites as blockers instead of guessing or acting without authorization. Output the work order only; do not schedule it.”
 
-### Start an assistant with read-only access and expand permissions gradually
+### Start an assistant with read-only access and expand permissions gradually {#read-only}
 
 **Advanced**
 
@@ -224,7 +224,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Separate reading, drafting, and sending permissions. Record recurring corrections and negative examples. Use supported account authorization rather than putting passwords in prompts or handoff files.
 - **Copyable prompt:** “For this stage, read only [authorized scope] and list tasks, supporting evidence, and uncertainties. Do not send messages or change data. After I review omissions and misclassifications, summarize the rules to adjust. Later, draft only the items I explicitly specify; execution or sending requires separate authorization.”
 
-### Distinguish actions taken, verified results, and unresolved status
+### Distinguish actions taken, verified results, and unresolved status {#verify-delivery}
 
 **Advanced**
 
@@ -235,7 +235,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Match the check to the deliverable. Reopen a file at the agreed path and inspect its contents. For a table update, retrieve the new row by its unique ID. For a publication, open the final URL and check that it shows the version just published.
 - **Copyable prompt:** “After [task], list actions taken, verified results, and unresolved items against the acceptance criteria. Attach a checkable file location, system receipt, or freshly read state for each, including the object and check time. Explain what the tests establish and what they do not cover. Do not claim completion without independent evidence or treat your own completion marker as proof.”
 
-### Preview and verify changes to a legacy project
+### Preview and verify changes to a legacy project {#legacy-project}
 
 **Advanced**
 
@@ -243,7 +243,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Include both a missing value and an existing value in the test copy. Preview the changes, run the script, and compare actual changes with the preview. Run it again on the same copy and expect zero additional changes. Check existing values and out-of-scope records as well.
 - **Copyable prompt:** “Fill [gap] within [scope] while preserving [behavior]. First confirm the test environment is isolated from production and record the initial state and rollback procedure. Preview the expected changes, apply them to the test copy, compare actual changes with the preview, then run again. Report the second run's change count, any out-of-scope differences, and anything still unverified.”
 
-### Build and check a spreadsheet formula with sample rows
+### Build and check a spreadsheet formula with sample rows {#spreadsheet-formulas}
 
 **Beginner**
 
@@ -252,7 +252,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 ## Evaluation & Reuse {#evaluation}
 
-### Choose reasoning effort for the task
+### Choose reasoning effort for the task {#reasoning-effort}
 
 **Advanced**
 
@@ -260,7 +260,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Change the setting in the tool and decide what to keep from the results. Test the effect of each setting.
 - **Copyable prompt:** “Design three test tasks with clear acceptance criteria for my usual [task type], so I can compare reasoning settings. Specify what to check for each task and where to record elapsed time and usage.”
 
-### Compare models on real tasks and assign work by risk and cost
+### Compare models on real tasks and assign work by risk and cost {#model-selection}
 
 **Advanced**
 
@@ -268,7 +268,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Add independent verification when failure would be costly. After repeated failures, check whether information, tools, or capability are missing before switching. Periodically remove redundant or rarely used tools.
 - **Copyable prompt:** “Design three representative tests and acceptance criteria for [task], recording accuracy, time, and cost. Based on the consequences of failure, specify which results require human or tool verification and when to add information, use a tool, or switch models.”
 
-### Evaluate failure cases before revising a prompt
+### Evaluate failure cases before revising a prompt {#prompt-evaluation}
 
 **Advanced**
 
@@ -277,7 +277,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Use available tools for calculations, retrieval, or code execution as needed and check their results. Mark tests that were not actually run.
 - **Copyable prompt:** “Here are the current prompt, sample inputs, and actual outputs: [materials]. Identify failure patterns and checkable passing criteria for each, distinguishing missing information, conflicting instructions, missing tools, and capability limits. Propose minimal changes and compare versions on the original and held-out examples. Clearly mark checks that were not run; do not claim a successful fix without testing.”
 
-### Turn a validated conversation into a reusable template
+### Turn a validated conversation into a reusable template {#reusable-template}
 
 **Advanced**
 
