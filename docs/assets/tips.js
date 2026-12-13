@@ -146,7 +146,7 @@
   }
 
   const levels = { beginner: labels.beginner, advanced: labels.advanced };
-  const keys = ["requirements", "context", "output", "workflow", "evaluation"];
+  const keys = ["requirements", "context", "output", "workflow", "learning", "evaluation"];
   const headings = Array.from(library.querySelectorAll(":scope > h2")).filter(heading => keys.includes(heading.id));
   if (headings.length !== keys.length) return;
   const topics = headings.map(buildTopic);

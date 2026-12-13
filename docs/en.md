@@ -18,6 +18,7 @@ AI interaction tips, with reusable examples and notes on what worked.
 - [Context & Materials](#context)
 - [Writing & Verification](#output)
 - [Tasks & Collaboration](#workflow)
+- [Learning & Thinking](#learning)
 - [Evaluation & Reuse](#evaluation)
 
 ## Requirements & Questions {#requirements}
@@ -196,34 +197,6 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Use this for tasks with a clear goal and several steps. For low-risk, reversible details, state a reasonable assumption and proceed. Ask first about decisions that change the goal or scope or have irreversible consequences.
 - **Copyable prompt:** “Once the goal and deliverables are clear, carry out the authorized steps through delivery. State your assumptions and proceed on small, reversible details. Ask me first about decisions that change the scope, require authorization, or are irreversible.”
 
-### Clarify learning needs before teaching and practice {#interactive-learning}
-
-**Advanced**
-
-- Use this to learn a new field or fill gaps in your foundations. Start with several rounds of questions about your goal, existing knowledge, scope, and available time. Turn the answers into a learning brief and confirm it before starting.
-- Teach one concept and give one exercise per round. Wait for the learner's answer before correcting misunderstandings. End each stage with a case that checks application, then adjust what comes next.
-- For presentation or negotiation practice, use realistic scenarios. After each answer, apply agreed criteria, quote specific issues, and repeat the same scenario to compare changes. Treat scores as practice feedback, not proof of competence.
-- To explore relationships between variables, turn one concept into a simple interactive page with sliders and exercises. Check formulas, boundary values, and scoring against known answers before practicing. Offline use depends on whether external resources are required.
-- **Copyable prompt:** “I want to learn [topic]. Ask me questions over several rounds to clarify my goal, existing knowledge, scope, and schedule. Summarize a learning brief for my confirmation. Then teach one concept and give one exercise per round, waiting for my answer before feedback. End each stage with a case to check understanding and adjust the next stage.”
-
-### Learn a complex concept through a fable {#learn-by-fable}
-
-**Beginner**
-
-- If you’re curious about a field but don’t know where to start, name the field and let the AI tell a story before revealing the concept.
-- **Copyable prompt:** “Choose a graduate-level concept from [field] that’s worth understanding even for someone outside the field.<br />
-  Requirements:<br />
-  1\. Keep the name of the concept a secret at first.<br />
-  2\. Illustrate the concept indirectly through a fable.<br />
-  3\. Give the characters a conflict, a choice to make and a twist.<br />
-  4\. Reveal the name of the concept near the end of the story.<br />
-  5\. Explain it in language a beginner can understand.<br />
-  6\. Show how the characters, events and conflict each map to parts of the concept.<br />
-  7\. Give three examples of how to apply it in everyday life.<br />
-  8\. Point out where the fable might oversimplify the concept or mislead the reader.<br />
-  Style:<br />
-  Use vivid, memorable language that’s easy to follow. Avoid a textbook tone.”
-
 ### Specify deliverables, exceptions, and boundaries for unattended tasks {#unattended-tasks}
 
 **Advanced**
@@ -267,6 +240,71 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 - Keep column letters, row numbers, and headers visible in a cropped screenshot. Replace sensitive values with fictional ones. Supply a result you calculated by hand and check a blank or duplicate value as well.
 - **Copyable prompt:** “I use [spreadsheet app]. In [cell], calculate [goal] and fill the formula down. Here are the columns and sample rows: [screenshot or pasted data]. For row [number], I expect [value]. Handle blanks using [rule]. Give me a formula I can paste, explain which references stay fixed when copied, and work through the sample row.”
+
+## Learning & Thinking {#learning}
+
+### Learn a complex concept through a fable {#learn-by-fable}
+
+**Beginner**
+
+- If you’re curious about a field but don’t know where to start, name the field and let the AI tell a story before revealing the concept.
+- **Copyable prompt:** “Choose a graduate-level concept from [field] that’s worth understanding even for someone outside the field.<br />
+  Requirements:<br />
+  1\. Keep the name of the concept a secret at first.<br />
+  2\. Illustrate the concept indirectly through a fable.<br />
+  3\. Give the characters a conflict, a choice to make and a twist.<br />
+  4\. Reveal the name of the concept near the end of the story.<br />
+  5\. Explain it in language a beginner can understand.<br />
+  6\. Show how the characters, events and conflict each map to parts of the concept.<br />
+  7\. Give three examples of how to apply it in everyday life.<br />
+  8\. Point out where the fable might oversimplify the concept or mislead the reader.<br />
+  Style:<br />
+  Use vivid, memorable language that’s easy to follow. Avoid a textbook tone.”
+
+### Solve a mystery in three rounds of clues {#concept-mystery}
+
+**Beginner**
+
+- When several explanations sound plausible, look for a clue that tells them apart.
+- **Copyable prompt:** “Pick a counterintuitive, useful concept from [field]. Keep its name hidden. Cast me as a detective investigating a puzzling event. Offer three hypotheses that each explain part of it. Reveal one clue per round for three rounds. Ask which explanation I favor and why, then wait. Choose the next clue in response to my reasoning without grading me yet. Make the final clue challenge my initial intuition. After round three, name the concept, explain what each hypothesis missed and why the mistake is tempting, and give three everyday examples. Start with the first scene only.”
+
+### Change one rule in a thought experiment {#thought-experiment}
+
+**Beginner**
+
+- Predict the immediate effect of a rule change, then explore how people adapt and what follows.
+- **Copyable prompt:** “Choose a difficult theory in [field] and keep it hidden. Change one basic rule of the world and state what stays fixed. Explore three stages, one at a time. What happens immediately? How do people adapt? What unexpected consequences follow? At each stage ask for my prediction and wait before describing a plausible outcome. Finally reveal the theory, give a real example and identify assumptions and disputed predictions. Begin with the new rule and the first question only.”
+
+### Follow one choice across two parallel worlds {#parallel-worlds}
+
+**Beginner**
+
+- Compare two lives side by side to see when a small difference begins to compound.
+- **Copyable prompt:** “Choose a concept from [field] that shapes long-term outcomes. Tell two stories with identical starting conditions and one different choice. Keep external events the same wherever possible. Compare the two lives after a day, a month, a year and ten years. Allow an early lead to reverse or disappear. Reveal the concept at the end. Trace when the gap widened and distinguish choice from luck. Change one assumption to show how the outcome could reverse. Explain how I could recognize this choice in real life.”
+
+### Make five decisions and live with the consequences {#decision-simulator}
+
+**Advanced**
+
+- Judge each choice using the information available at the time, then compare it with the outcome.
+- **Copyable prompt:** “Pick an overlooked theory in [field] without naming it. Give me a role, a goal and limited resources. Run five linked rounds. Show only what I could know at that point. Offer three plausible options with trade-offs or let me propose my own. Wait for my choice and let it shape the next round. Avoid hints and allow sound decisions to have unlucky outcomes. After round five, reveal the theory. Review each decision using only what I knew then, and discuss outcomes and luck separately. Identify one blind spot and let me replay the pivotal choice. Start with the setting and round one only.”
+
+### Teach the AI and catch its mistakes {#teach-back}
+
+**Advanced**
+
+- If you recognize an explanation but struggle to give one, try correcting a curious student’s misconceptions.
+- **Copyable prompt:** “Teach me [concept] through an everyday story, one example and a deceptively similar non-example. Then switch roles. As a beginner, ask me to teach it back in my own words and wait. Introduce three common misconceptions one at a time for me to correct. Ask for specifics if I am vague. Resolve each misconception explicitly before continuing. Finally give me a problem in a different field and wait for my answer. Use my explanations and application to distinguish understanding from repetition. Fluency alone does not count.”
+
+### Clarify learning needs before teaching and practice {#interactive-learning}
+
+**Advanced**
+
+- Use this to learn a new field or fill gaps in your foundations. Start with several rounds of questions about your goal, existing knowledge, scope, and available time. Turn the answers into a learning brief and confirm it before starting.
+- Teach one concept and give one exercise per round. Wait for the learner's answer before correcting misunderstandings. End each stage with a case that checks application, then adjust what comes next.
+- For presentation or negotiation practice, use realistic scenarios. After each answer, apply agreed criteria, quote specific issues, and repeat the same scenario to compare changes. Treat scores as practice feedback, not proof of competence.
+- To explore relationships between variables, turn one concept into a simple interactive page with sliders and exercises. Check formulas, boundary values, and scoring against known answers before practicing. Offline use depends on whether external resources are required.
+- **Copyable prompt:** “I want to learn [topic]. Ask me questions over several rounds to clarify my goal, existing knowledge, scope, and schedule. Summarize a learning brief for my confirmation. Then teach one concept and give one exercise per round, waiting for my answer before feedback. End each stage with a case to check understanding and adjust the next stage.”
 
 ## Evaluation & Reuse {#evaluation}
 
