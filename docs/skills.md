@@ -40,6 +40,12 @@ Web 平台技能集。命令行需要 Node.js 22 或以上，可用 `search` 查
 
 浏览器自动化命令行工具，附可选的 Agent 技能。需要 Node.js 20 或以上、可用浏览器和可访问的测试页面。 [技能说明](https://github.com/microsoft/playwright/blob/main/packages/playwright-core/src/tools/skills/playwright-cli/SKILL.md)
 
+### [ego-browser](https://github.com/citrolabs/ego-lite)
+
+需要接着自己在浏览器里做到一半的事时，选 ego-browser。例如，你在 ego lite 中登录后台并打开报表，交给 Agent 从多个标签页提取数据、核对差异，再由你查看原页。要反复验证同一套网页操作，优先选 Playwright CLI。
+
+人和 Agent 共用的 Chromium 浏览器。需在 macOS 或 Windows 上安装 ego lite，Agent 须能在同一台电脑上运行 `ego-browser skill` 读取当前版本的用法。 [技能说明](https://github.com/citrolabs/ego-lite/blob/main/skills/ego-browser/SKILL.md)
+
 ## 文档与知识库
 
 ### [MarkItDown](https://github.com/microsoft/markitdown)
