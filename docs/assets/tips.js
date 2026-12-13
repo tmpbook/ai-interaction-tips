@@ -168,7 +168,48 @@
   if (toc?.matches("ul") && Array.from(toc.querySelectorAll("a")).every(link => keys.includes(link.hash.slice(1)))) {
     toc.hidden = true;
   }
-  for (const { heading, nodes, section } of topics) {
+  const index = element("nav", "tip-index");
+  index.id = "tip-index";
+  const indexTitle = chinese ? "技巧索引" : "Tip index";
+  index.setAttribute("aria-label", indexTitle);
+  const buttons = element("div", "index-topics");
+  index.append(element("h2", "", indexTitle), buttons);
+  controls.before(index);
+  for (const { heading, nodes, section, cards } of topics) {
+    const toggle = element("button", "", heading.textContent.trim());
+    toggle.type = "button";
+    toggle.append(element("span", "", cards.length));
+    const list = element("ul", "index-links");
+    list.id = "index-" + heading.id;
+    list.hidden = true;
+    toggle.setAttribute("aria-controls", list.id);
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.addEventListener("click", () => {
+      const expand = list.hidden;
+      for (const button of buttons.children) {
+        const active = expand && button === toggle;
+        button.setAttribute("aria-expanded", String(active));
+        document.getElementById(button.getAttribute("aria-controls")).hidden = !active;
+      }
+    });
+    for (const card of cards) {
+      const item = element("li", "");
+      const link = element("a", "", card.querySelector("h3").textContent);
+      link.href = "#" + card.id;
+      link.addEventListener("click", event => {
+        if (link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+          event.preventDefault();
+          locate();
+        }
+      });
+      item.append(link);
+      list.append(item);
+    }
+    buttons.append(toggle);
+    index.append(list);
+    const back = element("a", "index-back", chinese ? "返回索引 ↑" : "Back to index ↑");
+    back.href = "#tip-index";
+    section.querySelector("h2").after(back);
     heading.before(section);
     nodes.forEach(node => node.remove());
   }
@@ -195,7 +236,7 @@
   function locate() {
     const target = document.getElementById(location.hash.slice(1));
     const card = target?.closest(".tip-card");
-    if (language) language.hash = card?.id || "";
+    if (language) language.hash = card?.id || (target === index ? index.id : "");
     if (!card) {
       if (target && keys.includes(target.id)) target.scrollIntoView();
       return;
