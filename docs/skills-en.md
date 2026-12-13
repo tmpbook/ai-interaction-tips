@@ -40,6 +40,12 @@ After changing a page, run the same task on desktop and mobile. For a filter, se
 
 Browser automation CLI with an optional agent skill. Requires Node.js 20 or later, a working browser and a reachable test page. [Agent skill](https://github.com/microsoft/playwright/blob/main/packages/playwright-core/src/tools/skills/playwright-cli/SKILL.md)
 
+### [ego-browser](https://github.com/citrolabs/ego-lite)
+
+Choose ego-browser to pick up where you left off in ego lite. For example, sign in and open several reports, then have the agent compare figures across tabs while you review the original pages. For repeatable browser tests, prefer Playwright CLI.
+
+A Chromium browser shared by you and your agent. Install ego lite on macOS or Windows. The agent needs to run `ego-browser skill` on that computer to read the guide for the installed version. [Agent skill](https://github.com/citrolabs/ego-lite/blob/main/skills/ego-browser/SKILL.md)
+
 ## Documents and knowledge bases
 
 ### [MarkItDown](https://github.com/microsoft/markitdown)
