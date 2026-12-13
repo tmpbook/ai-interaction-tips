@@ -206,6 +206,24 @@ AI interaction tips, with reusable examples and notes on what worked.
 - To explore relationships between variables, turn one concept into a simple interactive page with sliders and exercises. Check formulas, boundary values, and scoring against known answers before practicing. Offline use depends on whether external resources are required.
 - **Copyable prompt:** “I want to learn [topic]. Ask me questions over several rounds to clarify my goal, existing knowledge, scope, and schedule. Summarize a learning brief for my confirmation. Then teach one concept and give one exercise per round, waiting for my answer before feedback. End each stage with a case to check understanding and adjust the next stage.”
 
+### Learn a complex concept through a fable {#learn-by-fable}
+
+**Beginner**
+
+- If you’re curious about a field but don’t know where to start, name the field and let the AI tell a story before revealing the concept.
+- **Copyable prompt:** “Choose a graduate-level concept from [field] that’s worth understanding even for someone outside the field.<br />
+  Requirements:<br />
+  1\. Keep the name of the concept a secret at first.<br />
+  2\. Illustrate the concept indirectly through a fable.<br />
+  3\. Give the characters a conflict, a choice to make and a twist.<br />
+  4\. Reveal the name of the concept near the end of the story.<br />
+  5\. Explain it in language a beginner can understand.<br />
+  6\. Show how the characters, events and conflict each map to parts of the concept.<br />
+  7\. Give three examples of how to apply it in everyday life.<br />
+  8\. Point out where the fable might oversimplify the concept or mislead the reader.<br />
+  Style:<br />
+  Use vivid, memorable language that’s easy to follow. Avoid a textbook tone.”
+
 ### Specify deliverables, exceptions, and boundaries for unattended tasks {#unattended-tasks}
 
 **Advanced**
