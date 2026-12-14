@@ -27,6 +27,14 @@
     count: count => count + (count === 1 ? " tip" : " tips"),
   };
 
+  const toolsPage = !!library.querySelector('.site-nav a[aria-current="page"][href^="skills"]');
+  if (toolsPage) {
+    labels.topic = chinese ? "分类" : "Category";
+    labels.allTopics = chinese ? "全部分类" : "All categories";
+    labels.empty = chinese ? "没有符合条件的工具。" : "No tools match.";
+    labels.count = count => chinese ? count + " 个工具" : count + (count === 1 ? " tool" : " tools");
+  }
+
   function element(tag, className, text) {
     const node = document.createElement(tag);
     node.className = className;
@@ -34,7 +42,30 @@
     return node;
   }
 
-  function buildCard(heading, parts) {
+  function buildToolCard(heading, parts) {
+    const source = heading.querySelector("a[href]");
+    const [summary, ...instructions] = parts;
+    if (!source || !summary || !instructions.length) return null;
+
+    const card = element("article", "tip-card");
+    card.id = heading.id;
+    const description = summary.cloneNode(true);
+    description.classList.add("tip-summary");
+    const details = element("details", "tip-details");
+    details.append(element("summary", "", labels.details), ...instructions.map(node => node.cloneNode(true)));
+    card.append(element("h3", "", heading.textContent), description, details);
+
+    const actions = element("div", "tip-actions");
+    const link = element("a", "tip-copy", chinese ? "访问项目 ↗" : "Visit project ↗");
+    link.href = source.href;
+    link.setAttribute("aria-label", link.textContent + " " + source.textContent);
+    actions.append(link);
+    addShareLink(actions, card);
+    card.append(actions);
+    return card;
+  }
+
+  function buildTipCard(heading, parts) {
     const [difficulty, ...body] = parts;
     const level = Object.keys(levels).find(key => levels[key] === difficulty?.textContent.trim());
     if (!level) return null;
@@ -95,6 +126,11 @@
         }
       });
     }
+    addShareLink(actions, card);
+    return card;
+  }
+
+  function addShareLink(actions, card) {
     const link = element("a", "tip-share", chinese ? "复制链接" : "Copy link");
     link.href = "#" + encodeURIComponent(card.id);
     link.setAttribute("aria-live", "polite");
@@ -115,7 +151,6 @@
         window.prompt(chinese ? "请复制卡片链接" : "Copy this link", url.href);
       }
     });
-    return card;
   }
 
   function buildTopic(heading) {
@@ -127,6 +162,7 @@
     const grid = element("div", "tip-grid");
     const starts = nodes.flatMap((node, index) => node.tagName === "H3" ? [index] : []);
     if (starts[0] !== 1) return null;
+    const buildCard = toolsPage ? buildToolCard : buildTipCard;
     const cards = starts.map((start, index) => buildCard(nodes[start], nodes.slice(start + 1, starts[index + 1])));
     if (cards.some(card => !card)) return null;
 
@@ -146,9 +182,10 @@
   }
 
   const levels = { beginner: labels.beginner, advanced: labels.advanced };
-  const keys = ["requirements", "context", "output", "workflow", "learning", "evaluation"];
-  const headings = Array.from(library.querySelectorAll(":scope > h2")).filter(heading => keys.includes(heading.id));
-  if (headings.length !== keys.length) return;
+  const allHeadings = Array.from(library.querySelectorAll(":scope > h2"));
+  const keys = toolsPage ? allHeadings.map(heading => heading.id) : ["requirements", "context", "output", "workflow", "learning", "evaluation"];
+  const headings = allHeadings.filter(heading => keys.includes(heading.id));
+  if (!headings.length || headings.length !== keys.length) return;
   const topics = headings.map(buildTopic);
   if (topics.some(topic => !topic)) return;
 
@@ -157,7 +194,7 @@
     ["", labels.allTopics],
     ...headings.map(heading => [heading.id, heading.textContent.trim()]),
   ]);
-  const levelFilter = addFilter(controls, labels.level, [["", labels.allLevels], ...Object.entries(levels)]);
+  const levelFilter = toolsPage ? null : addFilter(controls, labels.level, [["", labels.allLevels], ...Object.entries(levels)]);
   const results = element("p", "tip-results");
   results.setAttribute("role", "status");
   controls.append(results);
@@ -170,7 +207,9 @@
   }
   const index = element("nav", "tip-index");
   index.id = "tip-index";
-  const indexTitle = chinese ? "技巧索引" : "Tip index";
+  const indexTitle = toolsPage
+    ? (chinese ? "工具索引" : "Tool index")
+    : (chinese ? "技巧索引" : "Tip index");
   index.setAttribute("aria-label", indexTitle);
   const buttons = element("div", "index-topics");
   index.append(element("h2", "", indexTitle), buttons);
@@ -220,7 +259,7 @@
       const matchesTopic = !topicFilter.value || topicFilter.value === heading.id;
       let visible = 0;
       for (const card of cards) {
-        card.hidden = !(matchesTopic && (!levelFilter.value || levelFilter.value === card.dataset.level));
+        card.hidden = !(matchesTopic && (!levelFilter?.value || levelFilter.value === card.dataset.level));
         if (!card.hidden) visible++;
       }
       section.hidden = !visible;
@@ -234,7 +273,7 @@
   filter();
   const language = library.querySelector(".language-link");
   function locate() {
-    const target = document.getElementById(location.hash.slice(1));
+    const target = document.getElementById(location.hash.slice(1)) || document.querySelector(":target");
     const card = target?.closest(".tip-card");
     if (language) language.hash = card?.id || (target === index ? index.id : "");
     if (!card) {
@@ -243,7 +282,7 @@
     }
     if (card.hidden || card.closest(".tip-topic").hidden) {
       topicFilter.value = "";
-      levelFilter.value = "";
+      if (levelFilter) levelFilter.value = "";
       filter();
     }
     card.scrollIntoView({ block: "center" });
