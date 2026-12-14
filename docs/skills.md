@@ -48,6 +48,12 @@ Web 平台技能集。命令行需要 Node.js 22 或以上，可用 `search` 查
 
 ## 文档与知识库
 
+### [Jina AI Reader](https://jina.ai/)
+
+拿到公开网页链接，想总结文章、对比几份技术文档或整理知识库时，用 Reader 把网页正文转成 Markdown。需要登录或操作页面时，优先用 ego-browser。
+
+在完整网址前加上 `https://r.jina.ai/`，例如 [https://r.jina.ai/https://example.com/](https://r.jina.ai/https://example.com/)。 [使用指南](https://jina.ai/reader/)
+
 ### [MarkItDown](https://github.com/microsoft/markitdown)
 
 要总结报告、比较两版演示稿，或把资料整理进知识库时，先提取成 Markdown。关键数字和复杂表格回到原件核对。
