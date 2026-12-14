@@ -48,6 +48,12 @@ A Chromium browser shared by you and your agent. Install ego lite on macOS or Wi
 
 ## Documents and knowledge bases
 
+### [Jina AI Reader](https://jina.ai/)
+
+Use Reader to turn public web pages into Markdown before summarizing articles, comparing technical docs or building a knowledge base. For pages that require signing in or interacting with controls, use ego-browser.
+
+Prefix the full URL with `https://r.jina.ai/`. Try [https://r.jina.ai/https://example.com/](https://r.jina.ai/https://example.com/). [Usage guide](https://jina.ai/reader/)
+
 ### [MarkItDown](https://github.com/microsoft/markitdown)
 
 When a report or slide deck needs to be summarized, compared or added to a knowledge base, convert it to Markdown first. Check key figures and complex tables against the original.
