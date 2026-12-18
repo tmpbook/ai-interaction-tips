@@ -104,6 +104,14 @@ AI interaction tips, with reusable examples and notes on what worked.
 - Start a personal knowledge base with an index, a short list of lasting preferences, and notes for one active task. Edit the original preference when it changes. At project close, carry forward only decisions and pitfalls likely to matter again.
 - **Copyable prompt:** “Summarize the current task in HANDOFF.md. Include the goal, output requirements, progress, decisions and why we made them, what was verified, and what remains open. End with next steps in priority order.”
 
+### Get a warning and save progress before a chat fills up {#context-checkup}
+
+**Advanced**
+
+- During a long task, ask what the tool can show about remaining context and stalled progress.
+- Treat 70% as an example. Adjust the threshold to leave room for later steps and verify that the setting took effect.
+- **Copyable prompt:** “Give me a plain-language checkup for this chat. First report the context limit, current usage and automatic compaction threshold. Mark anything you can’t verify as unknown. If the tool supports it and you have permission, set automatic compaction for this task only at 70% of the context limit. Preserve the goal, key constraints, decisions, open items and next step. If scheduled checks and notifications are available, check progress and usage every 30 minutes. Alert me if progress stalls or usage approaches the threshold. Stop checking when the task ends. Explain any unsupported steps and give me a short handoff summary at each milestone as a fallback. Finish with one paragraph covering what you changed, which settings you verified and what I still need to do manually.”
+
 ## Writing & Verification {#output}
 
 ### Ask for three sentences when a reply is too long {#three-sentences}
