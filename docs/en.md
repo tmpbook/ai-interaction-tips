@@ -316,6 +316,16 @@ AI interaction tips, with reusable examples and notes on what worked.
 
 ## Evaluation & Reuse {#evaluation}
 
+### Getting worse answers? Retest the same question {#answer-quality-check}
+
+**Advanced**
+
+- If a familiar task starts producing errors or missing requirements, pick a question with a known answer and record exactly what went wrong.
+- If only this task fails, check the prompt and supporting material for gaps. Are recurring rules saved in custom instructions? Look for older rules that conflict with this request.
+- If the chat has been running for a while, try the same prompt and materials in a fresh chat with the same model and reasoning settings. If fresh chats consistently do better, look for stale or conflicting information in the original conversation.
+- If several familiar tasks also fail, check the selected model, reasoning mode and remaining quota. If the account is shared, its origin is unclear or you recently switched devices or login environments often, review account notices and settings for changes. Those circumstances alone cannot establish a decline in model capability.
+- **Copyable prompt:** “Compare [original chat answer] and [fresh chat answer] against [original prompt and materials] and [acceptance criteria]. For each answer, identify errors and omissions and quote the relevant passages. Separate confirmed differences from possible causes. List settings I need to check manually. Finish with one retest that changes a single variable and explain how to interpret the result.”
+
 ### Choose reasoning effort for the task {#reasoning-effort}
 
 **Advanced**
