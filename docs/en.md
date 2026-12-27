@@ -191,6 +191,17 @@ AI interaction tips, with reusable examples and notes on what worked.
 - In content production, assign work by deliverable. For example, the researcher hands verified facts and open questions to the writer, who drafts from those notes. You approve the topic and final copy. Add a role when another stage will use its output.
 - **Copyable prompt:** “Implement only this feature. First propose the simplest implementation and the acceptance criteria, then wait for my confirmation.”
 
+### Delegate and verify code changes across agents {#multi-agent-handoff}
+
+**Advanced**
+
+- Give each agent enough context to start immediately and leave the next person a way to verify the result independently.
+- Include file paths, interface inputs and outputs, verified findings, what may change and what needs no further investigation. For a share link that breaks after filtering, include the steps to reproduce it, the relevant functions and the expected scroll target.
+- Give each task one testable outcome. Set checkpoints based on elapsed time and tool calls. If work remains at a checkpoint, record progress and split it further. Run independent tasks in parallel. If heavy jobs slow down or hit rate limits, reduce concurrency and compare.
+- Prefer completion or blocker notifications. If unavailable, check only brief status updates at intervals and fetch relevant logs on failure. After each stage, save decisions, changes, test results and next steps before compacting the chat or starting a new one with the handoff.
+- Have the implementer supply a repeatable test command or script. Ask the reviewer to run it independently and check the assertions. For example, filter out a card, open its share link and verify that the card becomes visible and scrolls into view.
+- **Copyable prompt:** “Split [development task] into independently testable tasks. Give each agent the target files, interface contracts, verified findings, permitted changes, checks it can skip and acceptance criteria. Order tasks by dependency, set checkpoints for elapsed time and tool calls, and reduce concurrency if rate limits kick in. Prefer completion or blocker notifications. Otherwise, check only brief status updates. At each milestone, hand off key decisions, changes, test results and next steps before continuing. Have the implementer provide a repeatable test command or script. Have the reviewer run it independently and report expected results, actual results and unverified items. If this environment lacks subagents, follow the same steps sequentially and say which checks you performed yourself.”
+
 ### Build a personal workbench from real work samples {#personal-workbench}
 
 **Advanced**
