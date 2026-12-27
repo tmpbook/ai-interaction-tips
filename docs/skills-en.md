@@ -93,3 +93,11 @@ Interactive diagram skill. Load the full skill package in a compatible agent and
 Produce a publication-ready flowchart, comparison or architecture diagram that matches a brand or presentation.
 
 Diagramming skill. Load the full package in a compatible agent to produce a self-contained HTML file with embedded SVG. [Usage guide](https://github.com/cathrynlavery/diagram-design/blob/HEAD/skills/diagram-design/SKILL.md)
+
+## Resource directories {#resource-directories}
+
+### [Awesome](https://github.com/sindresorhus/awesome)
+
+When the tools here don’t fit or you’re exploring an unfamiliar field, use Awesome to find topic-specific lists and shortlist projects.
+
+Open the [contents](https://github.com/sindresorhus/awesome#contents) in a browser and choose a platform, language or development area. For example, to find a frontend profiling tool, look for performance lists under Front-End Development. Check each project’s repository for browser support, recent maintenance and licensing. Share the best one to three matches with links and tradeoffs.
