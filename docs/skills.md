@@ -93,3 +93,11 @@ Python 转换工具，按文件格式安装依赖。处理幻灯片可安装 `ma
 为文章或演示制作一张可直接使用的流程图、对比图或架构图，并匹配品牌风格。
 
 制图 Skill。在兼容的 Agent 中加载完整技能包，输出内含 SVG 的独立 HTML 文件。 [使用指南](https://github.com/cathrynlavery/diagram-design/blob/HEAD/skills/diagram-design/SKILL.md)
+
+## 资源导航 {#resource-directories}
+
+### [Awesome](https://github.com/sindresorhus/awesome)
+
+已有工具都不合适，或想了解一个陌生技术领域时，从这里找专题清单，筛选候选项目。
+
+用浏览器打开[分类目录](https://github.com/sindresorhus/awesome#contents)，按平台、语言或开发方向进入专题清单。比如要找前端性能分析工具，先从前端开发分类找性能相关清单，再到候选项目的仓库核对支持的浏览器、近期维护情况和许可证。选出最匹配的 1～3 个，附项目链接和取舍理由。
