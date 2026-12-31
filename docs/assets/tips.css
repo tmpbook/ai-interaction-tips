@@ -323,3 +323,5 @@ a { color: var(--accent); text-underline-offset: .2em; }
   .index-links { grid-template-columns: 1fr; }
   .index-topics button { padding-inline: .5rem; overflow-wrap: anywhere; }
 }
+
+.tip-details pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .85rem; }

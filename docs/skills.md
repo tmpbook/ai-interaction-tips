@@ -7,6 +7,7 @@ lang: zh-CN
 <nav class="site-nav" aria-label="站点导航">
   <a href="./">交互技巧</a>
   <a href="skills.html" aria-current="page">技能与工具</a>
+  <a href="playbook.html">Agent 工作规范</a>
   <a class="language-link" href="skills-en.html" hreflang="en" lang="en">English</a>
 </nav>
 

@@ -35,6 +35,15 @@
     labels.count = count => chinese ? count + " 个工具" : count + (count === 1 ? " tool" : " tools");
   }
 
+  const playbook = !!library.querySelector("#setup");
+  if (playbook) {
+    labels.copy = chinese ? "复制内容" : "Copy";
+    labels.details = chinese ? "查看内容" : "View details";
+    labels.count = count => chinese ? count + " 项" : count + (count === 1 ? " item" : " items");
+    labels.empty = chinese ? "没有符合条件的条目。" : "No matching items.";
+    labels.failed = chinese ? "请手动复制展开的内容。" : "Select the expanded text to copy it.";
+  }
+
   function element(tag, className, text) {
     const node = document.createElement(tag);
     node.className = className;
@@ -72,7 +81,9 @@
 
     const items = body.flatMap(node => Array.from(node.querySelectorAll("li")));
     const promptItem = items.find(item => item.querySelector("strong")?.textContent.trim() === labels.prompt);
-    const prompt = promptItem?.textContent.trim().slice(labels.prompt.length).trim()
+    const prompt = playbook
+      ? body.find(node => node.matches("pre") || node.querySelector("pre"))?.textContent.trim()
+      : promptItem?.textContent.trim().slice(labels.prompt.length).trim()
       .replace(/^[:：]\s*/, "")
       .replace(/^(?:「(.*)」|“(.*)”)$/s, "$1$2");
 
@@ -183,7 +194,7 @@
 
   const levels = { beginner: labels.beginner, advanced: labels.advanced };
   const allHeadings = Array.from(library.querySelectorAll(":scope > h2"));
-  const keys = toolsPage ? allHeadings.map(heading => heading.id) : ["requirements", "context", "output", "workflow", "learning", "evaluation"];
+  const keys = toolsPage || playbook ? allHeadings.map(heading => heading.id) : ["requirements", "context", "output", "workflow", "learning", "evaluation"];
   const headings = allHeadings.filter(heading => keys.includes(heading.id));
   if (!headings.length || headings.length !== keys.length) return;
   const topics = headings.map(buildTopic);
@@ -207,7 +218,7 @@
   }
   const index = element("nav", "tip-index");
   index.id = "tip-index";
-  const indexTitle = toolsPage
+  const indexTitle = playbook ? (chinese ? "规范索引" : "Playbook index") : toolsPage
     ? (chinese ? "工具索引" : "Tool index")
     : (chinese ? "技巧索引" : "Tip index");
   index.setAttribute("aria-label", indexTitle);

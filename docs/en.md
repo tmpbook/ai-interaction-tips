@@ -7,6 +7,7 @@ lang: en
 <nav class="site-nav" aria-label="Navigation">
   <a href="en.html" aria-current="page">Interaction tips</a>
   <a href="skills-en.html">Skills &amp; tools</a>
+  <a href="playbook-en.html">Agent Playbook</a>
   <a class="language-link" href="./" hreflang="zh-CN" lang="zh-CN">中文</a>
 </nav>
 
